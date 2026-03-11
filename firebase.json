@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "public": "dist/trackfi/browser",
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
